@@ -1,0 +1,4 @@
+[oracle]
+usuario = SYSTEM
+clave = admin
+dsn = localhost:1521/XEPDB1
